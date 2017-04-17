@@ -1,1 +1,2 @@
-##sage-- break it down here! thanks as ever!
+### GRMPY PROJECTS IN REDCAP
+There are 3 projects in Banshee RedCap (i.e., https://banshee.uphs.upenn.edu) that GRMPY uses and 1 project in Selkie RedCap (i.e., https://selkie.uphs.upenn.edu) that is designated to GRMPY. 
