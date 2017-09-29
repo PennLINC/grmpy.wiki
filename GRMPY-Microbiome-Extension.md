@@ -1,7 +1,7 @@
 The purpose of this wiki is to explain who helped to implement Ted’s microbiome protocol here at Penn. Over the course of several months, different people and systems were useful in initiating the project and therefore this document highlights those individuals and systems. Frequent collaboration was key in getting data collection started in the BBL.
 
 ### PEOPLE
-CHOP CONTACTS
+****CHOP CONTACTS
 
 Lisa Mattei: Sequencing CHOP lab manager, first person of contact in helping to explain overall process to Ted and Sage. Guidance on downstream processing and collections is best handled by Lisa M and her team. She is the person responsible in helping new researchers in figuring out logistics, sample collection, shipping, storage, and preprocessing of data from CHOP’s perspective. 
 _Email_: MATTEIL@EMAIL.CHOP.EDU
