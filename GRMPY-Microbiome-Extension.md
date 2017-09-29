@@ -15,6 +15,14 @@ Zhang Huanjia: CHOP person to contact when shipments are expected to deliver at 
 
 _email_: ZHANGH9@EMAIL.CHOP.EDU
 
-PENN CONTACTS
+**PENN CONTACTS**
+
+Lisa Nessel: Project manager on the Penn side of things. Lisa N manages the Human Intervention Coe at Penn and is a part of the PennCHOP Microbiome program. Guidance on the upstream collection of samples is best handled by Lisa and her team. She was helpful in navigating the different requirements of Penn as opposed to CHOP’s specific requirements.
+
+_email_: nessel@mail.med.upenn.edu
+
+Unmesha Paladhi: She is the Penn coordinator who is in a similar role as Alissa (referenced above); however, she works for a Penn affiliated lab. She helped to figure out what systems and requirements Penn has in preparation for data collection and working with subjects.
+
+_email_: uroy@mail.med.upenn.edu
 
 ### SYSTEMS
