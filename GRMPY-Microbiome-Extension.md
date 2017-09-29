@@ -13,7 +13,7 @@ _email_: GALGANOA@EMAIL.CHOP.EDU
 
 Zhang Huanjia: CHOP person to contact when shipments are expected to deliver at their lab. Email his email as well as chopmicrobiome@email.chop.edu. Notify these emails as soon as you get notification from your subject for sample shipments. 
 
-_email_:ZHANGH9@EMAIL.CHOP.EDU
+_email_: ZHANGH9@EMAIL.CHOP.EDU
 
 PENN CONTACTS
 
