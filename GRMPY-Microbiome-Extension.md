@@ -3,7 +3,7 @@ The purpose of this wiki is to explain who helped to implement Ted’s microbiom
 ### PEOPLE
 _**CHOP CONTACTS**_
 
-**Lisa Mattei:** Sequencing CHOP lab manager, first person of contact in helping to explain overall process to Ted and Sage. Guidance on downstream processing and collections is best handled by Lisa M and her team. She is the person responsible in helping new researchers in figuring out logistics, sample collection, shipping, storage, and preprocessing of data from CHOP’s perspective. 
+**Lisa Mattei:** Sequencing CHOP lab manager, first person of contact in helping to explain overall process to Ted and Sage. Guidance on downstream processing and collections is best handled by Lisa M and her team. She is the person responsible in helping new researchers in figuring out logistics, sample collection, shipping, storage, and preprocessing of data from CHOP’s perspective. Would definitely meet with Lisa M in the beginning.
 
 _email_: MATTEIL@EMAIL.CHOP.EDU
 
@@ -17,7 +17,7 @@ _email_: ZHANGH9@EMAIL.CHOP.EDU
 
 _**PENN CONTACTS**_
 
-**Lisa Nessel:** Project manager on the Penn side of things. Lisa N manages the Human Intervention Coe at Penn and is a part of the PennCHOP Microbiome program. Guidance on the upstream collection of samples is best handled by Lisa and her team. She was helpful in navigating the different requirements of Penn as opposed to CHOP’s specific requirements.
+**Lisa Nessel:** Project manager on the Penn side of things. Lisa N manages the Human Intervention Coe at Penn and is a part of the PennCHOP Microbiome program. Guidance on the upstream collection of samples is best handled by Lisa and her team. She was helpful in navigating the different requirements of Penn as opposed to CHOP’s specific requirements. Would definitely meet with Lisa N in the beginning.
 
 _email_: nessel@mail.med.upenn.edu
 
@@ -34,3 +34,5 @@ _email_: uroy@mail.med.upenn.edu
 **Shipping:** Once eShip access is granted to you, you can now go in the system and create UPS labels (airway bill) that you will print to put on the shipping box. You will get a tracking number, which you should save somewhere to send to CHOP when alerting them of upcoming shipments. Instructions for creating airway bill outlined on next page. 
 
 **Nautilus labels:** Does NOT apply to Penn staff. CHOP is responsible for assigning Nautilus labels and this is something we do not have to worry about. It is just another identification number assigned to subjects.  I was sent down a rabbit hole trying to get permissions to create Nautilus labels; however, this is not applicable to us.
+
+### PRINTING UPS LABELS (AIRWAY BILL) INSTRUCTIONS
