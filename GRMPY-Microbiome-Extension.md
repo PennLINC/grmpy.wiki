@@ -2,8 +2,9 @@ The purpose of this wiki is to explain who helped to implement Ted’s microbiom
 
 ### PEOPLE
 CHOP CONTACTS
+
 Lisa Mattei: Sequencing CHOP lab manager, first person of contact in helping to explain overall process to Ted and Sage. Guidance on downstream processing and collections is best handled by Lisa M and her team. She is the person responsible in helping new researchers in figuring out logistics, sample collection, shipping, storage, and preprocessing of data from CHOP’s perspective. 
-o	MATTEIL@EMAIL.CHOP.EDU
+_Email_: MATTEIL@EMAIL.CHOP.EDU
 Alissa Galgano: CHOP coordinator responsible for collecting stool samples and aliquoting samples. She is the person who has the hands on knowledge in explaining the process to subjects and preparing the shipping supplies.
 o	GALGANOA@EMAIL.CHOP.EDU
 Zhang Huanjia: CHOP person to contact when shipments are expected to deliver at their lab. Email his email as well as chopmicrobiome@email.chop.edu. Notify these emails as soon as you get notification from your subject for sample shipments. 
