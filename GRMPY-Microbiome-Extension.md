@@ -58,6 +58,13 @@ _email_: uroy@mail.med.upenn.edu
     e. For “Special Instructions”, can leave everything blank.
 
     f. For “Email Notifications”, can check “Notify shipper on Delivery”. You will get an automated email when package is successfully delivered. Click Ship.
+11. Confirm everything is correct, cope the UPS tracking number and put in excel file and then press “Complete Shipment”
+12. Requirements for Exempt Human or Animal Specimen Packages page will appear, check the box and press continue.
+13. Click “Print Airwaybill” towards bottom of page. Once printed, cut along dotted line and slip into the shipping sleeve to tape on the shipping box. You can find shipping sleeves from UPS stores (you can get 2 at a time without paying) or you can look at UPS or FedEx location supplies that are located around the hospital. There are some near the hospital’s gift shop above the main lobby.
+14. Prep the shipping box, stick shipping sleeve on box as mentioned above, place the “Exempt Human Specimen” sticker on box, and put ziplock bag and gloves in box. Put the stool collection apparatus in box. Write BBLID on the stool collection tub in permanent marker. All ready to give to subject!
+
+a. **Review instructions that are on Saturn at: /Saturn/Coordinators/ Protocols/Wolf_Lab/microbiome_827524/instructions/Stool Collection Instructions
+
 
 
 
