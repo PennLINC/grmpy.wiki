@@ -36,3 +36,25 @@ _email_: uroy@mail.med.upenn.edu
 **Nautilus labels:** Does NOT apply to Penn staff. CHOP is responsible for assigning Nautilus labels and this is something we do not have to worry about. It is just another identification number assigned to subjects.  I was sent down a rabbit hole trying to get permissions to create Nautilus labels; however, this is not applicable to us.
 
 ### PRINTING UPS LABELS (AIRWAY BILL) INSTRUCTIONS
+1. Go to https://cms.business-services.upenn.edu/mail/eship.html
+2. Click “Shippers” on left tab menu and then click icon with "eShip@Penn"
+3. Log in with your penny and password
+4. Click "Click Here" for "begin business shipping"
+5. Click "SHIP" towards the top left hand corner and "Ship To"
+6. Click "Yes" to the question "does your shipment contain any of the following..." and "Domestic"
+7. Check "BIOLOGICAL MATERIALS" and then continue
+8. Next, you are going to categorize your shipping material. Shipping stool is considered an “Exempt Human Specimen”. Check "No" to everything up until the box "EXEMPT HUMAN OR ANIMAL SPECIMEN" shows up. Say "yes" to human and "no" to animal. Press continue.
+9. For “Material Name”, write “Human Stool Specimen” and put “100 gm” for Maximum Quantity per Inner receptacle and for Total Quantity in Package. The Net Value should be 1. Press continue.
+10. Fill out the following on the “Stage 3: Shipment Creation and Documentation”
+    a. For “Ship From”, you should put your BBL address (e.g., SAGE RUSH, UPENN,
+3400 Spruce Street 10th Floor of Gates Pavilion PHILADELPHIA PA 19104).
+    b. For “Ship To”, you should put Lisa Mattei’s information (i.e., Lisa Mattei, 3615 Civic Center Blvd CHOP Microbiome Center: Sattertt, ARC 903G, Philadelphia, PA, 19104). You can save this address to your address book.
+    c. For “Package Info”, under type select “Fibreboard box”. And put “4 lbs” for “Total Pkg Weight”. Put “UPS Next Day Air Saver” for “Service”. Can leave rest of section blank.
+    d. For “Billing References”, put in the microbiome 16 digit code: 400-4648-2-014006-5316-2001-3435. “Bill to” should be prepaid. 
+    e. For “Special Instructions”, can leave everything blank.
+    f. For “Email Notifications”, can check “Notify shipper on Delivery”. You will get an automated email when package is successfully delivered. Click Ship.
+
+
+
+
+
