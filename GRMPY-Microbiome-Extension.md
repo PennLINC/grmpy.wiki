@@ -46,12 +46,17 @@ _email_: uroy@mail.med.upenn.edu
 8. Next, you are going to categorize your shipping material. Shipping stool is considered an “Exempt Human Specimen”. Check "No" to everything up until the box "EXEMPT HUMAN OR ANIMAL SPECIMEN" shows up. Say "yes" to human and "no" to animal. Press continue.
 9. For “Material Name”, write “Human Stool Specimen” and put “100 gm” for Maximum Quantity per Inner receptacle and for Total Quantity in Package. The Net Value should be 1. Press continue.
 10. Fill out the following on the “Stage 3: Shipment Creation and Documentation”
-    a. For “Ship From”, you should put your BBL address (e.g., SAGE RUSH, UPENN,
-3400 Spruce Street 10th Floor of Gates Pavilion PHILADELPHIA PA 19104).
+
+    a. For “Ship From”, you should put your BBL address (e.g., SAGE RUSH, UPENN, 3400 Spruce Street 10th Floor of Gates Pavilion PHILADELPHIA PA 19104).
+
     b. For “Ship To”, you should put Lisa Mattei’s information (i.e., Lisa Mattei, 3615 Civic Center Blvd CHOP Microbiome Center: Sattertt, ARC 903G, Philadelphia, PA, 19104). You can save this address to your address book.
+
     c. For “Package Info”, under type select “Fibreboard box”. And put “4 lbs” for “Total Pkg Weight”. Put “UPS Next Day Air Saver” for “Service”. Can leave rest of section blank.
+
     d. For “Billing References”, put in the microbiome 16 digit code: 400-4648-2-014006-5316-2001-3435. “Bill to” should be prepaid. 
+
     e. For “Special Instructions”, can leave everything blank.
+
     f. For “Email Notifications”, can check “Notify shipper on Delivery”. You will get an automated email when package is successfully delivered. Click Ship.
 
 
