@@ -6,10 +6,10 @@ Final QA csv: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118
 
 Brief: Regional data derived from various pipelines went through various QA steps. These involved:
 
-1. Creation of the AntsCT-JLF Intersection Image
-2. Quantification of regional values and correlation values
-3. Distribution-based flagging of regional quantified measures from pipeline output
-4. Manual review of flagged images
+1. AntsCT-JLF Intersection Image
+2. Quantification of Regional Values and Correlation Values
+3. Distribution-Based Flagging of Quantified Measures from Pipeline Output
+4. Manual Review of Flagged Images 
 
 Each of these steps is further expanded upon below.
 
@@ -21,11 +21,11 @@ Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/s
 
 Example output: `/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline_20170716/*/*/jlf/maskedJLFParcel.nii.gz`
 
-# Quantification of Regional Values and Correlation values
+# Quantification of Regional Values and Correlation Values
 
 Generate volume, grey matter density, and cortical thickness values
 
-### JLF Volume
+### Volume
 
 There are multiple scripts involved in generating the volume data, but they are all located in the top level directory listed below. Following the top level directory is a list of each script that is involved along with a general description about their function.
 
@@ -43,48 +43,61 @@ Top Level Directory: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing
 
 Output:
 
-JLF + ANTsCT: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionVol_20170911.csv`
-ANTsCT: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_AntsCTVol_20170911.csv`
+JLF + ANTsCT: 
+`/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionVol_20170911.csv`
 
-### ANTsCT Values
+ANTsCT: 
+`/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_AntsCTVol_20170911.csv`
 
-Brief: CT values were produced for the JLF atlas and merged into a final csv using prepAntsCTJLFOutput.R.
+### Cortical Thickness
 
-Output: The n477 CT values can be found here on chead:
+Cortical Thickness values were generated while the structural pipeline was running ROIquant, and the script listed below coalesces the individual values into their given spreadsheet.
 
-/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsCTIntersectionCt_20170731.csv
+Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/prepAntsJLF_CT.R`
 
-Correlation Values
+Output: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionCT_20170911.csv`
 
-Brief: Correlation values were concatenated from $bblid_$datexscanid_quality.csv files that are produced from the pipeline.
+### Grey Matter Density
 
-Script: /data/joy/BBL/applications/xcpEngine/utils/qualityWrapper
+Grey Matter Density values were also generated while the structural pipeline was running ROIquant, and the script listed below coalesces the individual values into their given spreadsheet.
 
-this script is called from the command line
-example call: $XCPEDIR/qualityWrapper -d </path/to/your/design/file.dsn> -S 3
-this scripts creates the output in the same place that your design file products its output
-Output: /data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_norm.csv
+Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/prepAntsJLF_GMD.R`
 
-Distribution-based flagging of quantified measures from pipeline output
+Output: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionGMD_20170911.csv`
 
-Script: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/overallQAJLF.R
+### Norm Cross Correlation
 
-Input measures: JLFVol, JLF_CT, CTVol, normCrossCorr
+Correlation values were concatenated from $bblid_$datexscanid_quality.csv files that are produced from the structural pipeline. The script used to generate the output is a command line call from a wrapper in the applications directory, but the file listed below contains both the call used and the call to move the file into its standard output format.
 
-JLFVol: /data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsCTIntersectionVol_20170721.csv
-JLF_CT: /data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsValuesCT_20170721.csv
-CTVol: /data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_ctVol20170721.csv
-normCrossCorr: /data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_norm_20170721.csv
-Output: /data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv
+Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/NormCommand.sh`
 
-Manual review of images flagged by any outlier (including JLF or Euler)
+Output: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_NormQuality_20170826.csv`
 
-Brief: Visual inspection of subjects flagged in the distribution-based quantified measures.
 
-For this procedure, refer to /data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv (column: ManualFlag).
+# Distribution-Based Flagging of Quantified Measures from Pipeline Output
 
-Look at the flagged image for each subject with a non-zero number in the "sumOfFlags" column.
+Script: /data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/autoQA.R
 
-Excluded example: As subject 13128/*x2957 was flagged for JLFVolROIFlag, JLFVolLateralFlag, JLFCTROIFlag, JLFCTLateralFlag , and brainMaskFlag, it had a sum of 5 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to exclude, resulting in a "1" "ManualFlag" column and thus in the "t1Exclude column."
+Input measures: JLFVol, CTVol, JLF_CT, JLF_GMD Norm
 
-Non-excluded example: As subject 12073/*x2958 was flagged for JJLFVolROIFlag, it had a sum of 1 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to not exclude, resulting in a "0" in the "ManualExclude" column and thus in the "t1Exclude column."
+1. JLFVol: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionVol_20170911.csv`
+2. CTVol: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_AntsCTVol_20170911.csv`
+3. JLF_CT: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionCT_20170911.csv`
+4. JLF_GMD: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionGMD_20170911.csv`
+5. norm: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_NormQuality_20170826.csv`
+
+Output: /data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_structQAFlags_20170923.csv
+
+# Manual Review of Flagged Images 
+
+Visual Inspection of Subjects Flagged in the Distribution-Based Quantified Measures.
+
+For this procedure, look at the flagged images for each subject with a non-zero number in the "finalFlag" column, located in the flagged.csv output:
+
+Output: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_structQAFlags_20170923.csv`
+
+A txt file was made so that the flagged images could be viewed in one fslview session. The flagged images could be viewed using the call on the the following line.
+
+Flagged Images: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n9_ViewFlaggedT1.txt`
+
+Call To View: `fslview $(grep -i '^[^#]' /data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n9_ViewFlaggedT1.txt)`
