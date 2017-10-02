@@ -56,4 +56,4 @@ All of the B0 output images were merged into a single file to quickly inspect ea
 
 `fslview /data/joy/BBL/projects/grmpyProcessing2017/B0map/n118_RPSmerged.nii.gz`
 
-Once in fslview the images can be quickly cycled through by clicking the "Movie Mode"
+Once in fslview the images can be quickly cycled through by clicking the "Movie Mode"; all inspected B0 images for this cohort were calculated correctly.
