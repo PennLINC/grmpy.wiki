@@ -29,6 +29,8 @@ _email_: uroy@mail.med.upenn.edu
 
 **Fisher:** Where to order the microbiome supplies from. Supplies include: Stool collection system (bucket/hat), catalogue #2544208 and Shipping container, catalogue #22130430. Sharon/John (our finance and BA individuals) helped to order these supplies; we needed to get PO to order materials.
 
+**Spike's:** We purchased bags for participants to carry around the gigantic shipping box in. It is similar to a grocery bag. We ordered these bags from this company. Product #2150-81 Jumbo Non-Woven Grocery Tote (black, size of bag is 17" H X 9.5" W X 18" D. Link for the bag: http://www.pcna.com/leeds/en-us/leeds-bags-totes/product/2150-81_reg and person to contact: Amanda Schaffer, mailto:aschaffer@gospikes.com
+
 **eShip:** eShip is Penn’s enhanced express shipping process. For those individuals who need to ship hazardous materials, the system verifies that shippers have the proper training and helps ensure that shipments are prepared in accordance with the most current dangerous goods regulations from the International Air Transport Association (IATA) and the United States Department of Transportation (DOT). The system also provides guidance to those who need to ship internationally. For questions or concerns, can email eship@exchange.upenn.edu. The lab’s BA (John Hyon) is responsible for setting employees up in the system. KnowledgeLink training to complete to get access to ship through eShip: “Shipping Biologicals/Dry Ice for Clinical Staff” -- Must complete this in-person half day training to print UPS labels to place on the shipment box and to use the system to ship supplies
 
 **Shipping:** Once eShip access is granted to you, you can now go in the system and create UPS labels (airway bill) that you will print to put on the shipping box. You will get a tracking number, which you should save somewhere to send to CHOP when alerting them of upcoming shipments. Instructions for creating airway bill outlined on next page. 
@@ -64,7 +66,6 @@ _email_: uroy@mail.med.upenn.edu
 14. Prep the shipping box, stick shipping sleeve on box as mentioned above, place the “Exempt Human Specimen” sticker on box, and put ziplock bag and gloves in box. Write BBLID on the stool collection tub in permanent marker. Put the stool collection apparatus in box. All ready to give to subject!
 
     a. **Review instructions that are on Saturn at: /Saturn/Coordinators/ Protocols/Wolf_Lab/microbiome_827524/instructions/Stool Collection Instructions
-
 
 
 
