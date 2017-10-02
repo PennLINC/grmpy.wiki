@@ -27,7 +27,7 @@ _email_: uroy@mail.med.upenn.edu
 
 ### SYSTEMS
 
-**Fisher:** Where to order the microbiome supplies from. Supplies include: Stool collection system (bucket/hat), catalogue #2544208 and Shipping container, catalogue #22130430. Sharon/John helped to order these supplies, needed to get PO to order materials.
+**Fisher:** Where to order the microbiome supplies from. Supplies include: Stool collection system (bucket/hat), catalogue #2544208 and Shipping container, catalogue #22130430. Sharon/John (our finance and BA individuals) helped to order these supplies; we needed to get PO to order materials.
 
 **eShip:** eShip is Penn’s enhanced express shipping process. For those individuals who need to ship hazardous materials, the system verifies that shippers have the proper training and helps ensure that shipments are prepared in accordance with the most current dangerous goods regulations from the International Air Transport Association (IATA) and the United States Department of Transportation (DOT). The system also provides guidance to those who need to ship internationally. For questions or concerns, can email eship@exchange.upenn.edu. The lab’s BA (John Hyon) is responsible for setting employees up in the system. KnowledgeLink training to complete to get access to ship through eShip: “Shipping Biologicals/Dry Ice for Clinical Staff” -- Must complete this in-person half day training to print UPS labels to place on the shipment box and to use the system to ship supplies
 
