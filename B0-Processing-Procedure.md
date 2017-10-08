@@ -58,7 +58,7 @@ All of the B0 output images were merged into a single file to quickly inspect ea
 
 Once in fslview the images can be quickly cycled through by clicking the "Movie Mode"; all inspected B0 images for this cohort were calculated correctly.
 
-# Apply B0 maps to RestBold Images (Sequence 124)
+# Apply B0 maps to RestBold Images (Seq 124)
 
 Since the RestBold dicoms were not available for the grmpy dataset, the B0maps were applied using an alternative script:
 
