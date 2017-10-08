@@ -57,3 +57,31 @@ All of the B0 output images were merged into a single file to quickly inspect ea
 `fslview /data/joy/BBL/projects/grmpyProcessing2017/B0map/n118_RPSmerged.nii.gz`
 
 Once in fslview the images can be quickly cycled through by clicking the "Movie Mode"; all inspected B0 images for this cohort were calculated correctly.
+
+# Apply B0 maps to RestBold Images (Sequence 124)
+
+Since the RestBold dicoms were not available for the grmpy dataset, the B0maps were applied using an alternative script:
+
+* `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/restbold1_124mb/dico_command.sh`
+
+However, if the RestBold dicoms are available than it may be easier to refer to this script and the [reward wiki](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/B0-Procedure):
+
+* `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/restbold1_124mb/applyDicoCorrectWrapper.sh`
+
+The only required input for the `dico_command.sh`script is a cohort file, which entails the following input in this fixed order: (Input 4-6 is the output from the `runB0Calc.sh` script)
+
+1. BBL IDs
+2. DatexScanIDs
+3. RestBold_124 Images
+4. RPS Images       
+5. Mag1_Brain Images 
+6. Mask Image 
+
+Ensure to define the Output paths in the script and that the phase and coding direction of the RestBold Images corresponds to those that are listed in the final call of the script: `--unwarpdir=y- --dwell=.000528 --smooth3=0`, this information was extrapolated from the reward dataset.
+
+Output: `/data/joy/BBL/studies/grmpy/processedData/restbold1_124mb/dico/${bblid}/${datexscanid}`
+
+1.  `${bblid}_${datexscanid}_shiftmap.nii.gz`
+2.  `${bblid}_${datexscanid}_dico.nii.gz`
+
+Note that subject `/106071/${date}x10333/` did not have output from the `runB0Calc.sh`, because they did not have a t1 structural image, thus the applied distortion correction did not output.
