@@ -92,11 +92,11 @@ Restbold data were processed using the following command:
 
 `$XCPEDIR/xcpEngine -d /data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/restbold1_124mb/restbold_pipeline_20171010.dsn -c /data/joy/BBL/projects/grmpyProcessing2017/restbold1_124mb/n101_PipelineCohort_20171010.csv -o /data/joy/BBL/studies/grmpy/processedData/restbold1_124mb/restbold_pipeline_20171010/ -t 1 -m c -i /tmp/accelerator-grmpy-20171010`
 
-The Design File was copied from the following path, and slightly modified for the grmpy dataset:
+The Design File was copied from the following path, and slightly modified:
 
 `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/restbold1_124mb/restbold_pipeline_20171010.dsn`
 
-The Cohort File path is listed, and script used to make it is in the following line:
+The Cohort File path is listed, and the script used to make it is in the following line:
 
 File: `/data/joy/BBL/projects/grmpyProcessing2017/restbold1_124mb/n101_PipelineCohort_20171010.csv`
 Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/restbold1_124mb/Pipeline_SubjectFile.sh` 
