@@ -1,6 +1,7 @@
+## Overview
 The purpose of this Wiki is to describe how to collect data, from recruitment to uploading scans into X-nat. 
 # Recruitment
-## Script
+### Script
 The main points you need to hit when talking to a potential participant (PP) on the phone are as follows:
 * Introduction: Your name, position, and association with Penn
 * Reason for calling: Want to know if PP is interested in our study
@@ -10,8 +11,8 @@ The main points you need to hit when talking to a potential participant (PP) on 
 
 Direct Script Submitted to IRB:
 > Go to Coordinators>Protocols>Wolf_Lab>...
-## Phone-screening
-### Exclusions
+### Phone-screening
+#### Exclusions
 
 # Subject Folders
 Be sure to label each folder in the use the format
@@ -24,14 +25,14 @@ You can find all documents needed per participant using the following pathway.
 >Coordinaators>Protocols>Wolf_Lab>GRMPY_SUBJECT_FOLDER
 
 # Intake Visit
-## Consent
-## Study Enroll (Oracle)
-## CAPA Interview
-## Self-Report (Red Cap)
+### Consent
+### Study Enroll (Oracle)
+### CAPA Interview
+### Self-Report (Red Cap)
 # MRI Visit
-## Consent
-## BISS/MADRS
-## Neuroeconomic Battery
-## Self-Report Questionnaires (Red Cap)
-## MRI Scan
-## Loading Data
+### Consent
+### BISS/MADRS
+### Neuroeconomic Battery
+### Self-Report Questionnaires (Red Cap)
+### MRI Scan
+### Loading Data
