@@ -12,7 +12,16 @@ The main points you need to hit when talking to a potential participant (PP) on 
 Direct Script Submitted to IRB:
 > Go to Coordinators>Protocols>Wolf_Lab>...
 ### Phone-screening
+Use Oracle --> Screening --> Redo Full Screen
+
 #### Exclusions
+Any contraindications to MRI:
+* Metal inside the body (pacemaker, surgical implant)
+* Injury involving metal with a risk that metal pieces are still in the body/ injury
+* Pregnancy or breastfeeding
+* IUD's: ___ or ___; other IUD's okay
+* Tattoos not professionally done
+* 
 
 # Subject Folders
 Be sure to label each folder in the use the format
