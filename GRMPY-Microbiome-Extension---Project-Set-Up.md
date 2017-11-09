@@ -55,7 +55,7 @@ _email_: uroy@mail.med.upenn.edu
 
     c. For “Package Info”, under type select “Fibreboard box”. And put “4 lbs” for “Total Pkg Weight”. Put “UPS Next Day Air Saver” for “Service”. Can leave rest of section blank.
 
-    d. For “Billing References”, put in the microbiome 16 digit code: 400-4648-2-014006-5316-2001-3435. “Bill to” should be prepaid. 
+    d. For “Billing References”, put in the microbiome 16 digit code. “Bill to” should be prepaid. 
 
     e. For “Special Instructions”, can leave everything blank.
 
