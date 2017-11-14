@@ -31,7 +31,7 @@ Be sure to label each folder in the use the format
 **Initials-Date**
 
 You can find all documents needed per participant using the following pathway. 
->Coordinaators>Protocols>Wolf_Lab>GRMPY_SUBJECT_FOLDER
+>Coordinators>Protocols>TED_Protocols>GRMPY_822831>subjectFolder
 
 # Intake Visit
 ### Consent
