@@ -39,7 +39,7 @@ Top Level Directory: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing
 
 4. prepCtHeader.R: This script is called within prepAntsJLF_VOL.R and creates the ANTsCT segmentation column names (e.g., from the six-class segmentation of antsCt).
 
-5. combineAllVolVals.R: This script is called within prepAntsJLF_VOL.R and combines the QA variables and writes the proper output.
+5. prepcombineAllVolVals.R: This script is called within prepAntsJLF_VOL.R and combines the QA variables and writes the proper output.
 
 Output:
 
