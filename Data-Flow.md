@@ -42,6 +42,7 @@ Symptoms of Irritability are collected in four different measures:
 #### Retrieve
 
 ## Imaging
+For a full break-down on how to run the scan alongside the MRI technician, see this document: 
 ### Collect
 At the SC3T MRI scanner, use an external hard-drive to collect the ASL and PMU data and a USB to collect Frack-back responses.
 #### ASL Files:
@@ -51,12 +52,12 @@ Press "Ctrl+esc", type in "TWIX" in the search box. When TWIX is open, select RA
 Go to Windows Explorer > log > 
 
 #### Frack-back files
-BEFORE the scan begins, a file needs to be made with the participant's _scan id_. When setting up the presentation for the scanner, be sure to set this file as the folder under "Scenarios" in the___ interface (found under"Active Protocols > GRMPY > GRMPY").
+BEFORE the scan begins, a file needs to be made with the participant's _scan id_. When setting up the presentation for the scanner, be sure to set this file as the folder under "Scenarios" in the Presentation interface (found under"Active Protocols > GRMPY > GRMPY").
 
 AFTER the scan, check that the responses from the task saved into the folder you created. Put this folder into a USB.
 
 ### Store
-
+Be sure to download (XNat Upload Assistant)[https://wiki.xnat.org/documentation/how-to-use-xnat/image-session-upload-methods-in-xnat/using-the-desktop-upload-assistant]. Enter your password for XNat. You should also be logged into Monstrum Choose "GRMPY_V3"> Next > "Create New Subject"> enter BBLID > Next > Enter date that the scan took place > Folder with the format YYYYMMDD.822831_BBL_BBLID (Found in Doc > LUCKY2 > RT Export) > 
 
 ### Retrieve
 
