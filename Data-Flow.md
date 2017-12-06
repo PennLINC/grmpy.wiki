@@ -57,18 +57,47 @@ BEFORE the scan begins, a file needs to be made with the participant's _scan id_
 AFTER the scan, check that the responses from the task saved into the folder you created. Put this folder into a USB.
 
 ### Store
-Be sure to download (XNat Upload Assistant)[https://wiki.xnat.org/documentation/how-to-use-xnat/image-session-upload-methods-in-xnat/using-the-desktop-upload-assistant]. Enter your password for XNat. You should also be logged into Monstrum Choose "GRMPY_V3"> Next > "Create New Subject"> enter BBLID > Next > Enter date that the scan took place > Folder with the format YYYYMMDD.822831_BBL_BBLID (Found in Doc > LUCKY2 > RT Export) > 
+Be sure to download [XNat Upload Assistant](https://wiki.xnat.org/documentation/how-to-use-xnat/image-session-upload-methods-in-xnat/using-the-desktop-upload-assistant). Enter your password for XNat. You should also be logged into Monstrum After opening XNat Upload Assistant, choose "GRMPY_V3"> Next > "Create New Subject"> enter BBLID > Next > Enter date that the scan took place > Folder with the format YYYYMMDD.822831_BBL_BBLID (Found in Doc > LUCKY2 > RT Export) > Next > under session name, enter the SCAN ID with a "0" in front (0SCANID)> Click "Finish" and wait for the message "0SCANID was successfully uploaded to the archive."
+#### ASL files
 
-#### PMU and Fracback 
+#### PMU
 
-Go to XNAT website, and onto the manage file
+Go to [XNat](https://bblxnat.uphs.upenn.edu/app/template/Login.vm)> Browse > My Projects > GRMPY_822831_V3
+
+Click on the BBLID you want to add PMU to. Click "MR Session", then "Manage Files". Select "Add folder". Create a folder called "PMU" under restingBOLD_mb6_1200. You will need to choose the Level "scans" and enter the _number_ of restingBOLD_mb6_1200. Once the folder is created, select "Upload Files" and the folder you just made. Choose the compressed files of all PMU from the scan from the external hard-drive.
+
+#### Frackback
+Go to [XNat](https://bblxnat.uphs.upenn.edu/app/template/Login.vm)> Browse > My Projects > GRMPY_822831_V3
+
+Click on the BBLID you want to add PMU to. Click "MR Session", then "Manage Files". Select "Add folder". Create a folder called "PRESENTATION" under bbl1_fracback1_231mb. You will need to choose the Level "scans" and enter the _number_ of bbl1_fracback1_231mb. Once the folder is created, select "Upload Files" and the folder you just made. Choose the fack-back files that ends in ".log".
 
 ### Retrieve
-
+PENDING
 ## Neuroeconomics Battery
+### Collect
+For each task, use the participant's BBLID. For the q-task, you may need to delete the last digit and add it in after.
+
+Select ITC Version A,B, or C
+
+Risk and Loss Aversion should correspond with ITC version (If ITC=A, then Risk/ Loss= 1, etc.)
+
+EDT should use "New Version"
+
+### Store
+Transfer all files from the participant's session onto a USB. Transfer these files onto the Fantom Hard-drive
+
+### Retrieve
+PENDING
 
 ## Compuerterized Neurocognitive Battery (CNB) Data
-
-
+### Collect
+Use Battery: 
+### Store
+### Retrieve
+PENDING
 ## CAPA Data
+### Collect
 
+### Store
+### Retrieve
+PENDING
