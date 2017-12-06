@@ -59,6 +59,10 @@ AFTER the scan, check that the responses from the task saved into the folder you
 ### Store
 Be sure to download (XNat Upload Assistant)[https://wiki.xnat.org/documentation/how-to-use-xnat/image-session-upload-methods-in-xnat/using-the-desktop-upload-assistant]. Enter your password for XNat. You should also be logged into Monstrum Choose "GRMPY_V3"> Next > "Create New Subject"> enter BBLID > Next > Enter date that the scan took place > Folder with the format YYYYMMDD.822831_BBL_BBLID (Found in Doc > LUCKY2 > RT Export) > 
 
+#### PMU and Fracback 
+
+Go to XNAT website, and onto the manage file
+
 ### Retrieve
 
 ## Neuroeconomics Battery
