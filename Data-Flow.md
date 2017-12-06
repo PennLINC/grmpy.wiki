@@ -15,7 +15,12 @@ Go to My Projects> GRMPY DataEntry Interviews #tracker> Add/edit records> enter 
 From [Redcap](https://banshee.uphs.upenn.edu/), Go to My Projects> GRMPY DataEntry Interviews #tracker> Demographics and Dates. At the top of the chart, choose "Export Report", then "Raw CSV". You can delete any columns you don't need in the downloaded file. 
 
 Make sure you have the right permissions for access.to the GRMPY DataEntry Project.
+## Diagnosis
+### Collect
 
+### Store
+### Retrieve
+PENDING
 ## Medications
 ### Collect
 Medications are collected during the first study visit on the Medications Tracking Sheet (Found in Coordinators> Protocols> TED_Protocols> GRMPY_822831 > subjectFolder > admin > Med_Tracker).
