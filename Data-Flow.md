@@ -54,7 +54,7 @@ At the SC3T MRI scanner, use an external hard-drive to collect the ASL and PMU d
 Press "Ctrl+esc", type in "TWIX" in the search box. When TWIX is open, select RAID > "allow export while screening" > find ASL data with your BBL ID > right click > "copy total RAID" and choose your external hard-drive. After copying finishes, right click the ASL data with your BBLID again > "copy header of RAID file" to your external hard-drive.
 
 #### Physiological Measures (PMU, oxygen saturation, heart rate, respiration)
-Go to Windows Explorer > log > 
+Go to Windows Explorer > log > Choose files formatted Physio_YYYYMMDD_######_######-ce78-47b8-9d1c-ebad539bbb3c_Info.log
 
 #### Frack-back files
 BEFORE the scan begins, a file needs to be made with the participant's _scan id_. When setting up the presentation for the scanner, be sure to set this file as the folder under "Scenarios" in the Presentation interface (found under"Active Protocols > GRMPY > GRMPY").
@@ -62,9 +62,18 @@ BEFORE the scan begins, a file needs to be made with the participant's _scan id_
 AFTER the scan, check that the responses from the task saved into the folder you created. Put this folder into a USB.
 
 ### Store
-Be sure to download [XNat Upload Assistant](https://wiki.xnat.org/documentation/how-to-use-xnat/image-session-upload-methods-in-xnat/using-the-desktop-upload-assistant). Enter your password for XNat. You should also be logged into Monstrum After opening XNat Upload Assistant, choose "GRMPY_V3"> Next > "Create New Subject"> enter BBLID > Next > Enter date that the scan took place > Folder with the format YYYYMMDD.822831_BBL_BBLID (Found in Doc > LUCKY2 > RT Export) > Next > under session name, enter the SCAN ID with a "0" in front (0SCANID)> Click "Finish" and wait for the message "0SCANID was successfully uploaded to the archive."
-#### ASL files
+Be sure to download [XNat Upload Assistant](https://wiki.xnat.org/documentation/how-to-use-xnat/image-session-upload-methods-in-xnat/using-the-desktop-upload-assistant). Enter your password for XNat. You should also be logged into Monstrum After opening XNat Upload Assistant, choose "GRMPY_V3"> Next > "Create New Subject"> enter BBLID (If the BBLID is less than 6 digits, add a zero in front)> Next > Enter date that the scan took place > Folder with the format YYYYMMDD.822831_BBL_BBLID (Found in Doc > LUCKY2 > RT Export) > Next > under session name, enter the SCAN ID with a "0" in front (0SCANID)> Click "Finish" and wait for the message "0SCANID was successfully uploaded to the archive."
 
+After uploading to XNat, you will also store imaging files from XNat into Monstrum using Terminal.
+log into Monstrum (username@medulla), then run the following scripts:
+
+`sed -i 's/https:\/\/xnat.uphs.upenn.edu\/xnat/https:\/\/bblxnat.uphs.upenn.edu/g' .xnat.cfg`
+
+then `/import/monstrum/BBL_scripts/xnat_downloaders/bblxnat_dicom_downloader.py -scanid [SCAN ID OF SUBJECT] -outdir /import/monstrum/grmpy/subjects/`
+
+In a separate terminal window, run this to create directories: `sh /import/monstrum/grmpy/progs/bash/CreateDirectories_GRMPY.sh`
+#### ASL files
+Be sure to manually copy the raw ASL files (format: meas_MID#####_FID#####_ASL_3DSpiral_OnlineRecon.dat) onto the external hard-drive and into Monstrum (LUCKY2 >grmpy > subjects > your subject folder)
 #### PMU
 
 Go to [XNat](https://bblxnat.uphs.upenn.edu/app/template/Login.vm)> Browse > My Projects > GRMPY_822831_V3
@@ -106,3 +115,5 @@ PENDING
 ### Store
 ### Retrieve
 PENDING
+
+Summary Scores: 
