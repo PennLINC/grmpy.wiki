@@ -77,7 +77,27 @@ Be sure to download [XNat Upload Assistant](https://wiki.xnat.org/documentation/
 * Choose the folder with the format YYYYMMDD.822831_BBL_BBLID (Found in Doc > LUCKY2 > RT Export) > Next 
 * Under session name, enter the SCAN ID with a "0" in front (0SCANID)> Click "Finish" and wait for the message "0SCANID was successfully uploaded to the archive."
 
-* After uploading to XNat, you will also store imaging files from XNat into Monstrum using Terminal.
+* After uploading to XNat, you will also store imaging files from XNat into CfN and Monstrum using Terminal.
+**XNat to CfN (chead):
+
+log into chead (ssh -Y username@chead), then start a Q-login session by typing "qlogin".
+
+use the following commands within the Q-login:
+/share/apps/python/Python-2.7.9/bin/python /data/jux/BBL/applications-from-joy/scripts/bin/dicoms2nifti_bblxnat.py -scanid [SCANID] -download 1 -outdir /data/jux/BBL/studies/grmpy/rawData -tmpdir /data/jux/BBL/studies/grmpy/temp -check_existing 0 -force_unmatched 0 -download_example_dicom 0 -download_dicoms 0 -skip_oblique 0
+
+If you are uploading multiple scan ID's, you can use: 
+
+Subs='123 456 789'
+
+For s in ${Subs}; do
+
+/share/apps/python/Python-2.7.9/bin/python /data/jux/BBL/applications-from-joy/scripts/bin/dicoms2nifti_bblxnat.py -scanid ${s} -download 1 -outdir /data/jux/BBL/studies/grmpy/rawData -tmpdir /data/jux/BBL/studies/grmpy/temp -check_existing 0 -force_unmatched 0 -download_example_dicom 0 -download_dicoms 0 -skip_oblique 0 &
+
+done
+
+If any errors occur, be sure to note them in REDCap, and check the google doc for trouble-shooting. If your error does not show up, add your error to the google doc and ask the GRMPY data analyst (Robert) for help, then ask Chad for help.
+
+**XNat to Monstrum:
 log into Monstrum (username@medulla), then run the following scripts:
 
 `sed -i 's/https:\/\/xnat.uphs.upenn.edu\/xnat/https:\/\/bblxnat.uphs.upenn.edu/g' .xnat.cfg`
