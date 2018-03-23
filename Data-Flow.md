@@ -78,7 +78,7 @@ Be sure to download [XNat Upload Assistant](https://wiki.xnat.org/documentation/
 * Under session name, enter the SCAN ID with a "0" in front (0SCANID)> Click "Finish" and wait for the message "0SCANID was successfully uploaded to the archive."
 
 * After uploading to XNat, you will also store imaging files from XNat into CfN and Monstrum using Terminal.
-**XNat to CfN (chead):
+** XNat to CfN (chead):
 
 log into chead (ssh -Y username@chead), then start a Q-login session by typing "qlogin".
 
@@ -97,7 +97,7 @@ done
 
 If any errors occur, be sure to note them in REDCap, and check the google doc for trouble-shooting. If your error does not show up, add your error to the google doc and ask the GRMPY data analyst (Robert) for help, then ask Chad for help.
 
-**XNat to Monstrum:
+** XNat to Monstrum:
 log into Monstrum (username@medulla), then run the following scripts:
 
 `sed -i 's/https:\/\/xnat.uphs.upenn.edu\/xnat/https:\/\/bblxnat.uphs.upenn.edu/g' .xnat.cfg`
