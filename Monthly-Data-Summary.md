@@ -16,6 +16,9 @@ The purpose of this wiki is to explain the process of running the monthly data s
 * handedness
 * smoking
 * occupation
+### Demographics output CSV:
+Calculate: Average parental education
+Calculate: Difference between age at scan and age at diagnosis *(from another csv).
 
 ## diagnosis w/ summary variables
 * Axis 1 diagnoses aka specific DSM IV diagnosis (want to include?)
@@ -25,13 +28,22 @@ The purpose of this wiki is to explain the process of running the monthly data s
 * psychosis (prodromal, psychosis, scz)
 * mood (mood nos, mdd, bp1, "bpoth"
 * adhd
-* substance (substance/ alcohol/ cannabis/ other dependence/ abuse)* should look at and decide on summary
+* substance (substance/ alcohol/ cannabis/ other dependence/ abuse)
 * comorbid (not in csv, will create in R-code)
 
-### summary variables not included in this CSV that we may want to include in the summary CSV:
+### Diagnosis w/ summary variables Output CSV:
+Summarize: participants with a mood disorder (mood nos, mdd, bp1, "bpoth")
 
-* age at diagnosis
-* days between diagnosis and scan
+Summarize: participants with psychosis (prodromal, psychosis, scz)
+
+Summarize: number of diagnoses (total), number of diagnoses (substance), number of diagnoses (non-substance)
+
+Summarize: number of substance abuse dx (including alcohol, cannabis, and other)
+
+Summarize: number of substance dependence dx (including alcohol, cannabis, and other)
+
+Calculate: days between diagnosis and scan (
+
 * group (I or TD)
 
 
@@ -89,4 +101,9 @@ The purpose of this wiki is to explain the process of running the monthly data s
 * One CSV for each variable
 * eventually, an aggregate CSV with relevant variables:
 - ...
+
+## Tracker (requested)
+* Group (I/TD)
+* drug and pregnancy test results (pull straight from REDCap)
+
 ***
