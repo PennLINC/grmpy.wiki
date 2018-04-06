@@ -77,6 +77,11 @@ The purpose of this wiki is to explain the process of running the monthly data s
 * create summary scores for each
 * can create a total of ANY substance, or certain types?
 * Want a table of "substance AND spq s/s"?
+
+## IMGLOOK
+* drug/ pregnancy test results?
+* date of scan
+* What else needed?
 ***
 # Implementing the code
 ***
