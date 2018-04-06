@@ -1,7 +1,8 @@
-The purpose of this wiki is to explain the process of running the monthly data summary analysis. See the R-code under "psycha1 data summary". 
+The purpose of this wiki is to explain the process of running the monthly data summary analysis. See the R-code under "psycha1 data summary". Each section in "variables" is a csv given by psycha1.
 ***
-# Variables: Each section is a csv given by psycha1.
+# Variables
 ## Demographics
+* "scanagemonths"
 * race
 * ethnicity
 * dobirth (requested to remove)
@@ -34,7 +35,7 @@ The purpose of this wiki is to explain the process of running the monthly data s
 * group (I or TD)
 
 
-## GOASSESS proband
+## GOASSESS proband/ collateral (separately)
 * Robert started a script looking at the irritability question 
 * gadsympsumm (GAD symptom summary).
 * social, panic, OCD, PTSD- would need to create a summary score (not explicitly listed like GAD)
@@ -44,7 +45,7 @@ The purpose of this wiki is to explain the process of running the monthly data s
 ### summary variables not included in this CSV that we may want to include in the summary CSV:
 * Overall how many s/s of anxiety endorsed
 
-## BISS/MADRS
+## BISS/MADRS (requested)
 * Completed by Robert on Github, can edit to fit the new CSV's from Kosha
 
 ## Imaging scales
@@ -80,5 +81,7 @@ The purpose of this wiki is to explain the process of running the monthly data s
 # Implementing the code
 ***
 # Output
-* One CSV for each, we can talk about which ones 
+* One CSV for each variable
+* eventually, an aggregate CSV with relevant variables:
+- ...
 ***
