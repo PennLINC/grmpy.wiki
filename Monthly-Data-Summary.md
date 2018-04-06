@@ -20,6 +20,7 @@ The purpose of this wiki is to explain the process of running the monthly data s
 
 
 ## GOASSESS proband
+* Robert started a script looking at the irritability question 
 * gadsympsumm (GAD symptom summary).
 * social, panic, OCD, PTSD- would need to create a summary score (not explicitly listed like GAD)
   We can also create a yes/no section, but this may not be necessary as it's captured in diagnosis
@@ -38,23 +39,22 @@ The purpose of this wiki is to explain the process of running the monthly data s
 * ?
 
 ## Self-report
-* ALS
-* MAPS-SR
-* SWAN
-* Scared
-* RPAQ
+(The current scripts output an individual CSV for each, for psycha1 we can just modify the scripts to work on Kosha's CSV's)
 * ARI
 * BDI
+* Scared
+* ESWAN ADHD
 * BIS/BAS
+* RPAS
+* RSAS
 * GRIT
-* RPASSHORT
-
-#### Not on GitHub
-* physical anhedonia
-* social anhedonia
-* BSS
-* HCL
+* HCL 16
 * ACE
+* ALS
+* MAPS-SR
+
+#### Needs an R-script for summary score
+* ESWAN DMDD
 * PSQI
 
 ## Substance, Tanner, SPQ
