@@ -28,10 +28,42 @@ The purpose of this wiki is to explain the process of running the monthly data s
 ### summary variables not included in this CSV that we may want to include in the summary CSV:
 * Overall how many s/s of anxiety endorsed
 
-## Imaging scales
+## BISS/MADRS
+* Completed by Robert on Github, can edit to fit the new CSV's from Kosha
 
+## Imaging scales
+* STAI and STAXI, done by robert, can just convert/ manipulate for the psycha1 file
+
+### summary variables not included in this CSV that we may want to include in the summary CSV:
+* ?
+
+## Self-report
+* ALS
+* MAPS-SR
+* SWAN
+* Scared
+* RPAQ
+* ARI
+* BDI
+* BIS/BAS
+* GRIT
+* RPASSHORT
+
+#### Not on GitHub
+* physical anhedonia
+* social anhedonia
+* BSS
+* HCL
+* ACE
+* PSQI
+
+## Substance, Tanner, SPQ
+* create summary scores for each
+* can create a total of ANY substance, or certain types?
+* Want a table of "substance AND spq s/s"?
 ***
 # Implementing the code
 ***
 # Output
+* One CSV for each, we can talk about which ones 
 ***
