@@ -1,7 +1,22 @@
 The purpose of this wiki is to explain the process of running the monthly data summary analysis. See the R-code under "psycha1 data summary". 
 ***
-# Variables
-## diagnois w/ summary variables
+# Variables: Each section is a csv given by psycha1.
+## Demographics
+* race
+* ethnicity
+* dobirth (requested to remove)
+* dovisit
+* height
+* weight
+* bmi
+* education (+ mom and dad)
+
+#### to be added
+* handedness
+* smoking
+* occupation
+
+## diagnosis w/ summary variables
 * Axis 1 diagnoses aka specific DSM IV diagnosis (want to include?)
 * Previous Diagnosis Changed (not sure if consistent)
 * Age of Onset (for psychosis only, not sure if consistent)
