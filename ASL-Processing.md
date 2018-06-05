@@ -1,14 +1,13 @@
-# Reward Processing Wiki
+# Grmpy ASL Processing Wiki
 
-
-## General Overview
+# General Overview
 This wiki outlines the asl processing of the 150 grmpy subjects. 
 
 ## Run the XCP Engine
 
 Example command to run XCP: 
 
-```$XCPEDIR/xcpEngine -d /data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/asl/design_offlineRecon.dsn -c /data/jux/BBL/projects/asl_pipeline/cohorts/n67_offlineCohort.csv -o /data/joy/BBL/studies/grmpy/processedData/asl```
+`$XCPEDIR/xcpEngine -d /data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/asl/design_offlineRecon.dsn -c /data/jux/BBL/projects/asl_pipeline/cohorts/n67_offlineCohort.csv -o /data/joy/BBL/studies/grmpy/processedData/asl`
 
 **Requirements**: 
 1. Design file
@@ -18,10 +17,10 @@ Example command to run XCP:
 **Cohorts**
 
 A cohort file lists all of the subjects to be processed. This csv consists of five columns: id0, id1, img, antsct, and reference. 
-`id0: bblid   id1: datexscanid   img: raw asl image   antsct: /path/to/ants/output  reference: M0 image`  
+(`id0: bblid - id1: datexscanid - img: raw asl image - antsct: /path/to/ants/output - reference: M0 image`)
 
 Subjects were run in two cohorts (offline & online reconstruction): ```/data/jux/BBL/projects/asl_pipeline/cohorts/n*.csv```. 
-* Subjects in the online cohort are immediately ready to be run. 
+* Subjects in the online cohort are immediately ready to run. 
 * Subjects in the offline cohort require the user to create an M0 image from the asl image using this command: 
 `fslroi /data/joy/BBL/studies/grmpy/rawData/${bblid}/${datexscanid}/ASL_dicomref/nifti/${bblid}_${datexscanid}_asl_recon.nii.gz /data/joy/BBL/studies/grmpy/rawData/${bblid}/${datexscanid}/ASL_dicomref/nifti/${bblid}_${datexscanid}_asl_recon_M0.nii.gz 80 2`
 
