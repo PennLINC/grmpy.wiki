@@ -32,9 +32,9 @@ After CAPA has been successfully administered, the coordinator will need to fill
 
 * FIGS should be scanned into **saturn> Coordinators> Protocols> Active> GRMPY> Consents_GRMPY**.
 
-### Retrieve (**Changing**)
+### Retrieve
 Once Diagnosis is filled out in RedCap, it will be automatically populated into [Oracle](https://athena.uphs.upenn.edu/bblmain/clinics.jsp).
-* In Oracle, go to "Diagnosis," then "Diagnosis Retrieve." You can choose GRMPY from the drop-down menu and export the csv with all diagnoses
+Psycha1 (accessed using psycha1.med.upenn.edu) will automatically pull 
 ***
 ## Medications
 ### Collect
@@ -168,3 +168,5 @@ Use [WebCNP](https://webcnp.med.upenn.edu/?adminid=) to administer the CNB.
 PENDING
 ***
 Summary Scores: 
+
+At the end of each month, use the scripts in chead: /data/jux/BBL/projects/psycha1/scripts/summaryScore to create a new csv with summary scores from that month.
