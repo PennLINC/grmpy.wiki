@@ -2,20 +2,8 @@ The purpose of this wiki is to explain the process of running the monthly data s
 ***
 # Variables
 ## Demographics
-* "scanagemonths"
-* race
-* ethnicity
-* dobirth (requested to remove)
-* dovisit
-* height
-* weight
-* bmi
-* education (+ mom and dad)
+*need a way to split by group- I believe Kosha is pulling this?
 
-#### to be added
-* handedness
-* smoking
-* occupation
 ### Demographics output CSV:
 Calculate: Average parental education
 Calculate: Difference between age at scan and age at diagnosis *(from another csv).
@@ -26,7 +14,7 @@ Calculate: Difference between age at scan and age at diagnosis *(from another cs
 * Age of Onset (for psychosis only, not sure if consistent)
 * None
 * psychosis (prodromal, psychosis, scz)
-* mood (mood nos, mdd, bp1, "bpoth"
+* mood (mood nos, mdd, bp1, "bpoth")
 * adhd
 * substance (substance/ alcohol/ cannabis/ other dependence/ abuse)
 * comorbid (not in csv, will create in R-code)
@@ -91,9 +79,8 @@ Calculate: days between diagnosis and scan (
 * Want a table of "substance AND spq s/s"?
 
 ## IMGLOOK
-* drug/ pregnancy test results?
 * date of scan
-* What else needed?
+
 ***
 # Implementing the code
 ***
