@@ -1,7 +1,7 @@
 # Grmpy ASL Processing Wiki
 
 # General Overview
-This wiki outlines the asl processing of the 150 grmpy subjects. 
+This wiki outlines the asl processing of the 150 grmpy subjects. These subjects were processed using the ASL module of the XCP Engine. Please refer to [this power point](https://github.com/PennBBL/grmpy/blob/master/ASLPipeline_PPT_06082017.pdf) for more information on ASL.
 
 ## Run the XCP Engine
 
