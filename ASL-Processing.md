@@ -28,7 +28,7 @@ Script to create cohort file: `/data/jux/BBL/projects/grmpyProcessing2017/grmpyP
 
 **Design File**
 
-The asl design files live in:
+Be sure to choose the appropriate design file (online vs offline) based on data reconstruction. The asl design files live here:
 
 Online design file: ```/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/asl/design_onlineRecon.dsn```
 
@@ -37,6 +37,8 @@ Offline design file: `/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing
 ## Output
 
 Processed data: `/data/joy/BBL/studies/grmpy/processedData/asl`
+* time-series output: /data/joy/BBL/studies/grmpy/processedData/asl/*/*/cbf/*_perfusion.nii.gz
+* mean cbf output: /data/joy/BBL/studies/grmpy/processedData/asl/*/*/cbf/*_meanPerfusion.nii.gz
 
 ## Sample breakdown
 
