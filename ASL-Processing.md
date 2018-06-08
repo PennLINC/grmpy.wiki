@@ -37,8 +37,8 @@ Offline design file: `/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing
 ## Output
 
 Processed data: `/data/joy/BBL/studies/grmpy/processedData/asl`
-* time-series output: /data/joy/BBL/studies/grmpy/processedData/asl/*/*/cbf/*_perfusion.nii.gz
-* mean cbf output: /data/joy/BBL/studies/grmpy/processedData/asl/*/*/cbf/*_meanPerfusion.nii.gz
+* time-series output: `/data/joy/BBL/studies/grmpy/processedData/asl/*/*/cbf/*_perfusion.nii.gz`
+* mean cbf output: `/data/joy/BBL/studies/grmpy/processedData/asl/*/*/cbf/*_meanPerfusion.nii.gz`
 
 ## Sample breakdown
 
