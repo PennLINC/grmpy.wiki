@@ -17,9 +17,9 @@ Each of these steps is further expanded upon below.
 
 Brief: Creates a union of JLF and AntsCt Mask, which can more accurately measure brain structure.
 
-Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/struct_pipeline/JLFAntsCTMask.sh`
+Script: `/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/struct_pipeline/JLFAntsCTMask.sh`
 
-Example output: `/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline_20170716/*/*/jlf/maskedJLFParcel.nii.gz`
+Example output: `/data/jux/BBL/studies/grmpy/processedData/structural/struct_pipeline_20170716/*/*/jlf/maskedJLFParcel.nii.gz`
 
 # Quantification of Regional Values and Correlation Values
 
@@ -29,7 +29,7 @@ Generate volume, grey matter density, and cortical thickness values
 
 There are multiple scripts involved in generating the volume data, but they are all located in the top level directory listed below. Following the top level directory is a list of each script that is involved along with a general description about their function.
 
-Top Level Directory: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/`
+Top Level Directory: `/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/`
 
 1. prepAntsJLF_VOL.R: This is the main script that combines volume values into their given spreadsheets.
 
@@ -44,49 +44,49 @@ Top Level Directory: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing
 Output:
 
 JLF + ANTsCT: 
-`/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionVol_20170911.csv`
+`/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionVol_20170911.csv`
 
 ANTsCT: 
-`/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_AntsCTVol_20170911.csv`
+`/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_AntsCTVol_20170911.csv`
 
 ### Cortical Thickness
 
 Cortical Thickness values were generated while the structural pipeline was running ROIquant, and the script listed below coalesces the individual values into their given spreadsheet.
 
-Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/prepAntsJLF_CT.R`
+Script: `/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/prepAntsJLF_CT.R`
 
-Output: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionCT_20170911.csv`
+Output: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionCT_20170911.csv`
 
 ### Grey Matter Density
 
 Grey Matter Density values were also generated while the structural pipeline was running ROIquant, and the script listed below coalesces the individual values into their given spreadsheet.
 
-Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/prepAntsJLF_GMD.R`
+Script: `/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/prepAntsJLF_GMD.R`
 
-Output: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionGMD_20170911.csv`
+Output: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionGMD_20170911.csv`
 
 ### Norm Cross Correlation
 
 Correlation values were concatenated from $bblid_$datexscanid_quality.csv files that are produced from the structural pipeline. The script used to generate the output is a command line call from a wrapper in the applications directory, but the file listed below contains both the call used and the call to move the file into its standard output format.
 
-Script: `/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/NormCommand.sh`
+Script: `/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/NormCommand.sh`
 
-Output: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_NormQuality_20170826.csv`
+Output: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_NormQuality_20170826.csv`
 
 
 # Distribution-Based Flagging of Quantified Measures from Pipeline Output
 
-Script: /data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/autoQA.R
+Script: /data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/autoQA/autoQA.R
 
 Input measures: JLFVol, CTVol, JLF_CT, JLF_GMD Norm
 
-1. JLFVol: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionVol_20170911.csv`
-2. CTVol: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_AntsCTVol_20170911.csv`
-3. JLF_CT: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionCT_20170911.csv`
-4. JLF_GMD: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionGMD_20170911.csv`
-5. norm: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_NormQuality_20170826.csv`
+1. JLFVol: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionVol_20170911.csv`
+2. CTVol: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_AntsCTVol_20170911.csv`
+3. JLF_CT: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionCT_20170911.csv`
+4. JLF_GMD: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_jlfAntsCTIntersectionGMD_20170911.csv`
+5. norm: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_NormQuality_20170826.csv`
 
-Output: /data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_structQAFlags_20170923.csv
+Output: /data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_structQAFlags_20170923.csv
 
 # Manual Review of Flagged Images 
 
@@ -94,10 +94,10 @@ Visual Inspection of Subjects Flagged in the Distribution-Based Quantified Measu
 
 For this procedure, look at the flagged images for each subject with a non-zero number in the "finalFlag" column, located in the flagged.csv output:
 
-Output: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_structQAFlags_20170923.csv`
+Output: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_structQAFlags_20170923.csv`
 
 A txt file was made so that the flagged images could be viewed in one fslview session. The flagged images could be viewed using the call on the the following line.
 
-Flagged Images: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n9_ViewFlaggedT1.txt`
+Flagged Images: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n9_ViewFlaggedT1.txt`
 
-Call To View: `fslview $(grep -i '^[^#]' /data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n9_ViewFlaggedT1.txt)`
+Call To View: `fslview $(grep -i '^[^#]' /data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n9_ViewFlaggedT1.txt)`
