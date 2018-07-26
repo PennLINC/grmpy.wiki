@@ -2,7 +2,7 @@
 
 The structural pipeline processes Raw T1 images through multiple modules, including AntsCT, GMD, JLF, ROIQUANT, Norm, and StrucQA. In order to launch the structural pipeline, a Cohort File and Design File are needed. 
 
-Example Output: `/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline_20170716/103679/20160409x10110/*` 
+Example Output: `/data/jux/BBL/studies/grmpy/processedData/structural/struct_pipeline_20170716/103679/20160409x10110/*` 
 
 # Cohort File
 
@@ -10,11 +10,11 @@ A Cohort File lists all of the subjects of interest that will run through the st
 
 Example: 
 
-`/data/joy/BBL/projects/grmpyProcessing2017/structural/struct_pipeline/n3_Cohort_20170716.csv`
+`/data/jux/BBL/projects/grmpyProcessing2017/structural/struct_pipeline/n3_Cohort_20170716.csv`
 
 Call:
  
-`subjects=/data/joy/BBL/studies/grmpy/rawData/*/*/MPRAGE_TI1100_ipat2/nifti/*.nii.gz`
+`subjects=/data/jux/BBL/studies/grmpy/rawData/*/*/MPRAGE_TI1100_ipat2/nifti/*.nii.gz`
 
 `for s in $subjects; do ID=$(echo $s|cut -d '/' -f8); TP=$(echo $s|cut -d '/' -f9); echo $ID,$TP,$s>>ExampleCohort.csv; done`
 
@@ -24,7 +24,7 @@ A Design File is used to define the input and output path, as well as to modify 
 
 Design File: 
 
-`/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/struct_pipeline/struct_pipeline_20170821.dsn`
+`/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/struct_pipeline/struct_pipeline_20170821.dsn`
 
 ### AntsCt
 
@@ -33,13 +33,13 @@ https://github.com/PennBBL/pncReproc2015Scripts/wiki/PNC-T1-Processing-with-ANTs
 
 AntsCT output for GRMPY can be found here:
 
-`/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/antsCT`
+`/data/jux/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/antsCT`
 
 ### GMD
 
 GMD output for GRMPY can be found here: 
 
-`/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/gmd`
+`/data/jux/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/gmd`
 
 ### JLF
 
@@ -47,36 +47,36 @@ This pipeline generates volume values for all subjects and also segments the bra
 
 JLF output for GRMPY can be found here: 
 
-`/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/jlf`
+`/data/jux/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/jlf`
 
 * Three subjects failed to run JLF and were re-submitted post-hoc: 
 
-  `/data/joy/BBL/projects/grmpyProcessing2017/structural/struct_pipeline/n3_Cohort_20170716.csv`
+  `/data/jux/BBL/projects/grmpyProcessing2017/structural/struct_pipeline/n3_Cohort_20170716.csv`
 
 ### Roiquant
 
 Parc file (required Input file): 
 
-`/data/joy/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/struct_pipeline/grmpy.parc`
+`/data/jux/BBL/projects/grmpyProcessing2017/grmpyProcessing2017Scripts/structural/struct_pipeline/grmpy.parc`
 
 Roiquant output for GRMPY can be found here: 
 
-`/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/roiquant`
+`/data/jux/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/roiquant`
 
 ### Norm
 
-Norm template: `/data/joy/BBL/studies/pnc/template/pnc_template_brain.nii.gz`
+Norm template: `/data/jux/BBL/studies/pnc/template/pnc_template_brain.nii.gz`
 
 Norm output for GRMPY can be found here: 
 
-`/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/norm`
+`/data/jux/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/norm`
 
 strucQA
 
-strucQA output for GRMPY can be found here: `/data/joy/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/strucQA`
+strucQA output for GRMPY can be found here: `/data/jux/BBL/studies/grmpy/processedData/structural/struct_pipeline/struct_pipeline_20170716/bblid/datexscanid/strucQA`
 
 # Command to Launch Pipeline
 
 The script used to call the structural pipeline is a command line wrapper in the applications directory, which can be run on chead using the following call as an example.
 
-Call: `/data/joy/BBL/applications/xcpEngine/xcpEngine -d struct_pipeline_20170821.dsn -m c -t`
+Call: `/data/jux/BBL/applications/xcpEngine/xcpEngine -d struct_pipeline_20170821.dsn -m c -t`
