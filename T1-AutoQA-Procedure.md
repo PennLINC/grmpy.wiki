@@ -2,7 +2,7 @@
 
 Auto QA analyzes the structural data that is inputed, and flags the subjects that are more than 2.5 standard deviations from the mean for a given output of a pipeline, including JLF volume, AntsCT volume, JLF cortical thickness, JLF grey matter density, and Norm Quality. 
 
-Final QA csv: `/data/joy/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_structQAFlags_20170923.csv`
+Final QA csv: `/data/jux/BBL/projects/grmpyProcessing2017/structural/autoQA/n118_structQAFlags_20170923.csv`
 
 Brief: Regional data derived from various pipelines went through various QA steps. These involved:
 
