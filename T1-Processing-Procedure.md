@@ -10,7 +10,7 @@ A Cohort File lists all of the subjects of interest that will run through the st
 
 Example: 
 
-`/data/jux/BBL/projects/grmpyProcessing2017/structural/struct_pipeline/n3_Cohort_20170716.csv`
+`/data/jux/BBL/projects/grmpyProcessing/grmpyProcessing2017/structural/struct_pipeline/n3_Cohort_20170716.csv`
 
 Call:
  
