@@ -10,6 +10,8 @@ The output of this script -- logJacobian determinant images -- are capable of qu
 ### One important sanity check that should follow this process:
 If things have worked corrected, you should be able to use the ses_01 and ses_02 composite warps (here, ${SubID}_ses-01_T1wCorticalThicknessNormalizedtogrmpyTemplateCompositeWarp.nii.gz and ${SubID}_ses-02_T1wCorticalThicknessNormalizedtogrmpyTemplateCompositeWarp.nii.gz)from the antsApplyTransforms calls to take ses_01 and ses_01 cortical thickness from ses space directly into group template space. The group template should overlay. 
 
+
+
 #!/bin/bash
 
 path=/data/joy/BBL/studies/grmpy/BIDS/derivatives/antsct
