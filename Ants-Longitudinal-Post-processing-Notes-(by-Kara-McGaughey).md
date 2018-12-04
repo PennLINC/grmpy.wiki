@@ -50,6 +50,6 @@ CreateJacobianDeterminantImage 3 $path2/${SubID}_ses-01_T1wCorticalThicknessNorm
 CreateJacobianDeterminantImage 3 $path2/${SubID}_ses-02_T1wCorticalThicknessNormalizedtogrmpyTemplateCompositeWarp.nii.gz $path2/${SubID}_ses-02_T1wCorticalThicknessNormalizedtogrmpyTemplatelogJacobian.nii.gz 1 0
 " >> $path1/${SubID}-script.sh
 
-qsub -m e -M mckar@pennmedicine.upenn.edu -l h_vmem=26G,s_vmem=25G $path1/$SubID-script.sh
+qsub -m e -M youremailaddress@pennmedicine.upenn.edu -l h_vmem=26G,s_vmem=25G $path1/$SubID-script.sh
 
 done
