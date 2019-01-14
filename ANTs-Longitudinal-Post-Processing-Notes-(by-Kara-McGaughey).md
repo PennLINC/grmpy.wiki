@@ -1,11 +1,12 @@
 ### This post-processing script:
 * Registers single-subject templates (SSTs) from subject-specific space to group template space
-* Uses composite warps to take ses_01 and ses_02 cortical thickness into SST and then group template space
 * Uses composite warps to create a logJacobian determinant image (for both ses_01 and ses_02).
+* Uses composite warps to take ses_01 and ses_02 skull-stripped, bias-corrected images into SST and then group template space
+* Uses composite warps to take ses_01 and ses_02 cortical thickness into SST and then group template space
 
 ### output is here
 
-`/data/jux/BBL/projects/grmpyProcessing/grmpyProcessing2017Scripts/structural`
+`/data/joy/BBL/studies/grmpy/BIDS/derivatives/antsCtLongPostProc_20181130`
 
 ### code is now here
 
