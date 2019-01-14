@@ -4,6 +4,9 @@
 * Uses composite warps to take ses_01 and ses_02 skull-stripped, bias-corrected images into SST and then group template space
 * Uses composite warps to take ses_01 and ses_02 cortical thickness into SST and then group template space
 
+* To avoid running for partially-processed subjects, the script checks for necessary files and outputs these names into MissingCaseList.txt
+* Subjects that are missing 1 or more files are printed into NotProcessedList.txt
+
 ### Output is here:
 
 `/data/joy/BBL/studies/grmpy/BIDS/derivatives/antsCtLongPostProc_20181130`
